@@ -1,0 +1,262 @@
+{
+  "day": "day1",
+  "category": "business-product communication",
+  "items": [
+    {
+      "word": "feature",
+      "explaination": "A useful part of the product that helps users do something important.",
+      "usage": "This feature helps customers save time when they manage their tasks."
+    },
+    {
+      "word": "benefit",
+      "explaination": "The positive result a user gets from using the product.",
+      "usage": "The main benefit is that users can finish the process faster and with less effort."
+    },
+    {
+      "word": "value",
+      "explaination": "The practical importance or advantage the product gives to customers.",
+      "usage": "The value of this feature is that it makes daily work simpler for the team."
+    },
+    {
+      "word": "improve productivity",
+      "explaination": "To help people do more work in less time.",
+      "usage": "This update improves productivity because employees spend less time on repeated tasks."
+    },
+    {
+      "word": "save time",
+      "explaination": "To reduce the amount of time needed to complete something.",
+      "usage": "The app saves time by putting all the important information in one place."
+    },
+    {
+      "word": "simplify",
+      "explaination": "To make something easier to understand or use.",
+      "usage": "We simplified the process so new users can get started quickly."
+    },
+    {
+      "word": "streamline",
+      "explaination": "To make a process smoother, faster, and less complicated.",
+      "usage": "The dashboard streamlines daily work by removing unnecessary steps."
+    },
+    {
+      "word": "user-friendly",
+      "explaination": "Easy for people to learn and use.",
+      "usage": "The new screen is user-friendly, so non-technical teams can use it without training."
+    },
+    {
+      "word": "intuitive",
+      "explaination": "Easy to understand without much explanation.",
+      "usage": "The design is intuitive, so users know what to do right away."
+    },
+    {
+      "word": "easy to adopt",
+      "explaination": "Simple for people or teams to start using.",
+      "usage": "This tool is easy to adopt because it fits into the current workflow."
+    },
+    {
+      "word": "customer needs",
+      "explaination": "What customers want or expect from the product.",
+      "usage": "We built this feature around customer needs, not around internal processes."
+    },
+    {
+      "word": "pain point",
+      "explaination": "A problem that causes frustration or difficulty for users.",
+      "usage": "One pain point was that users had to repeat the same action many times."
+    },
+    {
+      "word": "solution",
+      "explaination": "Something that solves a problem.",
+      "usage": "Our solution makes the task easier for the customer service team."
+    },
+    {
+      "word": "challenge",
+      "explaination": "A difficult situation that needs attention.",
+      "usage": "The main challenge was helping users finish the task with fewer steps."
+    },
+    {
+      "word": "problem solved",
+      "explaination": "A phrase used to show that an issue has been fixed.",
+      "usage": "With this update, the problem solved is slow manual entry."
+    },
+    {
+      "word": "reduce effort",
+      "explaination": "To make users do less work.",
+      "usage": "The new flow reduces effort by filling in the common details automatically."
+    },
+    {
+      "word": "faster workflow",
+      "explaination": "A way of working that takes less time.",
+      "usage": "The new layout creates a faster workflow for the support team."
+    },
+    {
+      "word": "better experience",
+      "explaination": "A smoother and more satisfying way for users to interact with the product.",
+      "usage": "This change gives customers a better experience on mobile devices."
+    },
+    {
+      "word": "clearer process",
+      "explaination": "A process that is easier to understand and follow.",
+      "usage": "We designed a clearer process so users always know what comes next."
+    },
+    {
+      "word": "more convenient",
+      "explaination": "Easier and more practical for users.",
+      "usage": "It is more convenient because customers can complete the task from one screen."
+    },
+    {
+      "word": "accessible",
+      "explaination": "Easy for many different people to use or reach.",
+      "usage": "The feature is accessible to all teams, even those with no technical background."
+    },
+    {
+      "word": "reliable",
+      "explaination": "Working well in a consistent way.",
+      "usage": "The product is reliable, so users can depend on it every day."
+    },
+    {
+      "word": "consistent",
+      "explaination": "The same quality or behavior every time.",
+      "usage": "We made the experience consistent across all pages to reduce confusion."
+    },
+    {
+      "word": "efficient",
+      "explaination": "Done with less waste of time or effort.",
+      "usage": "This option is efficient because it helps managers review requests quickly."
+    },
+    {
+      "word": "effective",
+      "explaination": "Producing the desired result.",
+      "usage": "The new message is effective because more users complete the form."
+    },
+    {
+      "word": "scalable",
+      "explaination": "Able to grow and handle more users or more work.",
+      "usage": "The platform is scalable, so it can support more customers as the business grows."
+    },
+    {
+      "word": "flexible",
+      "explaination": "Able to adjust to different needs or situations.",
+      "usage": "The product is flexible enough to fit different team processes."
+    },
+    {
+      "word": "customizable",
+      "explaination": "Able to be changed to fit user preferences.",
+      "usage": "The dashboard is customizable, so each team can see what matters most to them."
+    },
+    {
+      "word": "visible",
+      "explaination": "Easy to see and understand.",
+      "usage": "The progress is visible to everyone, which helps teams stay aligned."
+    },
+    {
+      "word": "transparent",
+      "explaination": "Clear and open, with no hidden parts.",
+      "usage": "The process is transparent, so customers know what is happening with their request."
+    },
+    {
+      "word": "approval process",
+      "explaination": "The steps needed before something is accepted.",
+      "usage": "We shortened the approval process so decisions happen faster."
+    },
+    {
+      "word": "workflow",
+      "explaination": "The series of steps people follow to complete a task.",
+      "usage": "The workflow is simpler now, so the team can focus on more important work."
+    },
+    {
+      "word": "business need",
+      "explaination": "A goal or requirement important to the company.",
+      "usage": "This feature was added to support an important business need for faster reporting."
+    },
+    {
+      "word": "priority",
+      "explaination": "Something that is more important than other things.",
+      "usage": "Our top priority is helping users complete the task without confusion."
+    },
+    {
+      "word": "impact",
+      "explaination": "The effect something has on users or the business.",
+      "usage": "The impact of this change is fewer support requests and happier customers."
+    },
+    {
+      "word": "outcome",
+      "explaination": "The result of an action or decision.",
+      "usage": "A good outcome is that users finish their work with less frustration."
+    },
+    {
+      "word": "results",
+      "explaination": "The final effects or achievements from a change.",
+      "usage": "We expect better results because the process is now much easier."
+    },
+    {
+      "word": "adoption",
+      "explaination": "The process of people starting to use a product or feature.",
+      "usage": "Higher adoption usually happens when a feature is simple and clearly useful."
+    },
+    {
+      "word": "engagement",
+      "explaination": "How actively users interact with the product.",
+      "usage": "This improvement should increase engagement because users can find value faster."
+    },
+    {
+      "word": "retention",
+      "explaination": "The ability to keep users coming back.",
+      "usage": "Better retention often comes from a product that feels helpful and easy to use."
+    },
+    {
+      "word": "customer satisfaction",
+      "explaination": "How happy customers are with the product or service.",
+      "usage": "Customer satisfaction improves when users can complete tasks without support."
+    },
+    {
+      "word": "business impact",
+      "explaination": "The effect a feature has on company goals or performance.",
+      "usage": "The business impact is lower cost and a faster response time."
+    },
+    {
+      "word": "time to value",
+      "explaination": "How quickly a customer sees value after starting to use the product.",
+      "usage": "We reduced time to value by making setup much simpler."
+    },
+    {
+      "word": "go-live",
+      "explaination": "The moment when a new feature or product becomes available to users.",
+      "usage": "The go-live plan focuses on a smooth launch for all teams."
+    },
+    {
+      "word": "roll out",
+      "explaination": "To release something to users in stages or all at once.",
+      "usage": "We will roll out the new feature gradually to reduce risk."
+    },
+    {
+      "word": "feedback",
+      "explaination": "Comments or opinions from users about a product.",
+      "usage": "We used customer feedback to make the process easier to follow."
+    },
+    {
+      "word": "refine",
+      "explaination": "To improve something by making small changes.",
+      "usage": "We refined the experience after hearing what users found confusing."
+    },
+    {
+      "word": "align",
+      "explaination": "To make sure people agree on the same goal or direction.",
+      "usage": "We aligned the feature with the business goal of reducing manual work."
+    },
+    {
+      "word": "clarify",
+      "explaination": "To make something easier to understand.",
+      "usage": "This screen clarifies the next step, so users do not get stuck."
+    },
+    {
+      "word": "highlight",
+      "explaination": "To show the most important part of something.",
+      "usage": "The report highlights the most important customer activity for the team."
+    }
+  ],
+  "mini_demos": [
+    "This feature helps users complete the task faster, which saves time and improves productivity.",
+    "We simplified the process so the experience is more intuitive, more convenient, and easier to adopt.",
+    "The business impact is better customer satisfaction, stronger engagement, and a clearer workflow for the team."
+  ],
+  "closing_paragraph": "This feature was designed to solve a real customer pain point and make the experience more user-friendly. It streamlines the workflow, saves time, and improves productivity for the team. The main benefit is a clearer process that is easier to adopt, more convenient to use, and more valuable for the business. In simple terms, it helps people do their work faster, with less effort, and with better results."
+}
